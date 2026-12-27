@@ -1,0 +1,61 @@
+server:
+  port: ${SERVER_PORT:8080}
+  # 默认只监听回环地址。如需经反向代理对外提供服务，请显式设置 SERVER_ADDRESS=0.0.0.0 并前置认证网关。
+  address: ${SERVER_ADDRESS:127.0.0.1}
+
+spring:
+  application:
+    name: wechat-lightning
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:mysql://127.0.0.1:3306/wechat_lightning?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&useSSL=false}
+    username: ${SPRING_DATASOURCE_USERNAME:root}
+    # 不提供默认口令：请通过 .env 或环境变量提供本机 MySQL 凭据。
+    password: ${SPRING_DATASOURCE_PASSWORD:}
+    hikari:
+      maximum-pool-size: ${SPRING_DATASOURCE_POOL_SIZE:10}
+      connection-timeout: 5000
+  data:
+    redis:
+      host: ${SPRING_DATA_REDIS_HOST:127.0.0.1}
+      port: ${SPRING_DATA_REDIS_PORT:6379}
+      timeout: ${SPRING_DATA_REDIS_TIMEOUT:2s}
+  jpa:
+    hibernate:
+      ddl-auto: ${SPRING_JPA_DDL_AUTO:update}
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: false
+        jdbc:
+          time_zone: Asia/Shanghai
+  jackson:
+    default-property-inclusion: non_null
+
+app:
+  # 默认离线演示。设为 false 开启 live；live 缺少凭据时任务会明确失败，绝不静默回退到 demo。
+  demo-mode: ${APP_DEMO_MODE:true}
+  # 可选 API Key 网关；留空表示不启用（此时只应监听回环地址）。
+  api-key: ${APP_API_KEY:}
+  cors:
+    allowed-origins: ${APP_CORS_ALLOWED_ORIGINS:http://localhost:5173,http://127.0.0.1:5173,http://localhost:5175,http://127.0.0.1:5175,http://localhost:8088,http://127.0.0.1:8088}
+  workflow:
+    max-concurrent: ${APP_WORKFLOW_MAX_CONCURRENT:2}
+    queue-capacity: ${APP_WORKFLOW_QUEUE_CAPACITY:8}
+    demo-stage-delay: ${APP_DEMO_STAGE_DELAY:1200ms}
+    max-html-chars: ${APP_MAX_HTML_CHARS:100000}
+    max-html-bytes: ${APP_MAX_HTML_BYTES:1000000}
+  dashscope:
+    api-key: ${DASHSCOPE_API_KEY:}
+    base-url: ${DASHSCOPE_BASE_URL:https://dashscope.aliyuncs.com}
+    text-model: ${QWEN_TEXT_MODEL:qwen-plus}
+    image-model: ${QWEN_IMAGE_MODEL:qwen-image-2.0}
+    image-size: ${QWEN_IMAGE_SIZE:1328*1328}
+    http-timeout: ${QWEN_HTTP_TIMEOUT:60s}
+    image-poll-interval: ${QWEN_IMAGE_POLL_INTERVAL:2s}
+    image-poll-timeout: ${QWEN_IMAGE_POLL_TIMEOUT:180s}
+  storage:
+    generated-images-dir: ${GENERATED_IMAGES_DIR:generated_images}
+    logs-dir: ${HTTP_LOGS_DIR:logs}
+  wechat:
+    app-id: ${WECHAT_APPID:}
+    secret: ${WECHAT_SECRET:}

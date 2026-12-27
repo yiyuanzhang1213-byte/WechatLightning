@@ -1,0 +1,24 @@
+# 本地凭据（复制 .env.example 生成，绝不提交）
+.env
+.env.*
+!.env.example
+
+# 依赖与构建产物
+node_modules/
+backend/target/
+frontend/dist/
+*.tsbuildinfo
+
+# 测试与运行产物
+frontend/test-results/
+frontend/playwright-report/
+logs/
+generated_images/
+.run/
+*.log
+
+# 编辑器 / 系统文件
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

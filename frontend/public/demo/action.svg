@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="三步行动清单">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff9ec"/>
+      <stop offset="1" stop-color="#fdeccf"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1100" cy="610" r="190" fill="#e0a44d" fill-opacity="0.10"/>
+  <circle cx="90" cy="80" r="130" fill="#1d6b57" fill-opacity="0.06"/>
+
+  <rect x="72" y="64" width="164" height="40" rx="20" fill="#e0a44d"/>
+  <text x="94" y="91" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="18" font-weight="700" fill="#3c2a07" letter-spacing="1">ACTION · 02</text>
+  <text x="72" y="184" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="54" font-weight="800" fill="#3b2c12">把趋势变成行动</text>
+  <text x="72" y="240" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="25" fill="#86693a">选择一个小场景，完成一次从输入到输出的闭环。</text>
+
+  <g font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif">
+    <rect x="72" y="300" width="336" height="300" rx="24" fill="#ffffff" fill-opacity="0.9"/>
+    <circle cx="130" cy="366" r="32" fill="#1d6b57"/>
+    <text x="130" y="378" text-anchor="middle" font-size="30" font-weight="800" fill="#ffffff">1</text>
+    <text x="104" y="452" font-size="32" font-weight="800" fill="#1f3f34">先定义问题</text>
+    <text x="104" y="498" font-size="21" fill="#5f786d">读者是谁？读完后</text>
+    <text x="104" y="530" font-size="21" fill="#5f786d">希望他获得什么？</text>
+
+    <rect x="432" y="300" width="336" height="300" rx="24" fill="#ffffff" fill-opacity="0.9"/>
+    <circle cx="490" cy="366" r="32" fill="#e0a44d"/>
+    <text x="490" y="378" text-anchor="middle" font-size="30" font-weight="800" fill="#3c2a07">2</text>
+    <text x="464" y="452" font-size="32" font-weight="800" fill="#1f3f34">再构建流程</text>
+    <text x="464" y="498" font-size="21" fill="#5f786d">把重复步骤交给工具，</text>
+    <text x="464" y="530" font-size="21" fill="#5f786d">把判断与取舍留给自己。</text>
+
+    <rect x="792" y="300" width="336" height="300" rx="24" fill="#ffffff" fill-opacity="0.9"/>
+    <circle cx="850" cy="366" r="32" fill="#2f8a70"/>
+    <text x="850" y="378" text-anchor="middle" font-size="30" font-weight="800" fill="#ffffff">3</text>
+    <text x="824" y="452" font-size="32" font-weight="800" fill="#1f3f34">最后做校验</text>
+    <text x="824" y="498" font-size="21" fill="#5f786d">用可复核的规则检查</text>
+    <text x="824" y="530" font-size="21" fill="#5f786d">输出，而不是只凭感觉。</text>
+  </g>
+  <text x="72" y="644" font-family="'Segoe UI',Arial,sans-serif" font-size="19" fill="#9a845d" letter-spacing="3">ILLUSTRATION · GENERATED LOCALLY FOR OFFLINE DEMO</text>
+</svg>
